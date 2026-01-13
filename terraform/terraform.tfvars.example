@@ -1,0 +1,32 @@
+# Example Terraform variables file
+# Copy this file to terraform.tfvars and update with your values
+
+# AWS Configuration
+aws_region = "us-east-1"
+environment = "dev"
+
+# VPC Configuration
+vpc_id = "vpc-xxxxxxxxxxxxxxxxx"
+private_subnet_ids = ["subnet-xxxxxxxxxxxxxxxxx", "subnet-yyyyyyyyyyyyyyyyy"]
+bastion_security_group_id = "sg-xxxxxxxxxxxxxxxxx"  # Optional
+
+# Database Configuration
+db_instance_class = "db.t3.micro"
+db_allocated_storage = 20
+db_max_allocated_storage = 100
+db_name = "product_search"
+db_username = "admin"
+db_password = "YourSecurePassword123!"
+db_backup_retention_period = 7
+db_backup_window = "03:00-04:00"
+db_maintenance_window = "sun:04:00-sun:05:00"
+db_deletion_protection = false
+skip_final_snapshot = true
+
+# Lambda Configuration
+lambda_timeout = 30
+lambda_memory_size = 512
+sentence_transformer_model = "all-MiniLM-L6-v2"
+
+# Logging Configuration
+log_retention_days = 14

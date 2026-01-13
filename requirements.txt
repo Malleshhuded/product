@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.21.0
+pandas>=1.3.0
+sentence-transformers>=2.2.0
+scikit-learn>=1.0.0
+
+# Database
+mysql-connector-python>=8.0.0
+sqlalchemy>=1.4.0
+
+# AWS
+boto3>=1.26.0
+botocore>=1.29.0
+
+# Data generation
+faker>=15.0.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional: For local Lambda testing
+lambda-local>=0.1.0
